@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZyroCode</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">ZyroCode</div>
+
+  <div class="nav">
+    <div class="icon" onclick="showTab('home')">🏠<span>Strona główna</span></div>
+    <div class="icon" onclick="showTab('smallcaps')">🔤<span>Smallcaps</span></div>
+    <div class="icon" onclick="showTab('scripts')">📜<span>Skrypty</span></div>
+  </div>
+
+  <div class="social">
+    <a href="https://www.youtube.com/@Zyro_Code?sub_confirmation=1" target="_blank">▶</a>
+    <a href="https://dc.gg/zyrocode" target="_blank">💬</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <div id="home" class="tab active">
+    <h1>Witaj w ZyroCode</h1>
+    <p>Nowoczesna strona ze skryptami i narzędziami.</p>
+  </div>
+
+  <div id="smallcaps" class="tab">
+    <h2>Smallcaps Generator</h2>
+    <input id="inputText" placeholder="Wpisz tekst...">
+    <button onclick="convert()">Konwertuj</button>
+    <div id="output"></div>
+  </div>
+
+  <div id="scripts" class="tab">
+    <h2>Skrypty (SUB wymagany)</h2>
+    <div id="scriptArea">🔒 Zablokowane - wymagany sub</div>
+  </div>
+
+  <div id="admin" class="tab">
+    <h2>Admin Panel</h2>
+    <input id="scriptName" placeholder="Nazwa skryptu">
+    <textarea id="scriptContent" placeholder="Treść skryptu"></textarea>
+    <button onclick="addScript()">Dodaj</button>
+    <div id="scriptList"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

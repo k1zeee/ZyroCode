@@ -1,0 +1,74 @@
+body{
+margin:0;
+font-family:'Cherry Bomb One', cursive;
+background:#0f1f14;
+color:#b6ffb6;
+background-image: linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px),
+linear-gradient(0deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+background-size:20px 20px;
+}
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px;
+background:#102818;
+position:sticky;
+top:0;
+}
+
+.nav .icon{
+display:inline-block;
+margin:0 10px;
+cursor:pointer;
+position:relative;
+transition:0.3s;
+}
+
+.nav .icon span{
+display:none;
+margin-left:5px;
+}
+
+.nav .icon:hover span{
+display:inline;
+}
+
+.nav .icon:hover{
+transform:scale(1.2);
+}
+
+.social a{
+margin:0 10px;
+font-size:20px;
+transition:0.3s;
+}
+
+.social a:hover{
+transform:scale(1.3);
+}
+
+.tab{display:none;padding:20px;}
+.tab.active{display:block;}
+
+button{
+background:#2aff7a;
+border:none;
+padding:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+input,textarea{
+width:100%;
+margin-top:10px;
+padding:10px;
+background:#0b1a10;
+color:white;
+border:1px solid #2aff7a;
+}
